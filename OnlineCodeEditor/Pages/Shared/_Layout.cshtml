@@ -1,0 +1,39 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Online Code Editor</title>
+
+    <!-- Purple Theme CSS -->
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <!-- NAVBAR -->
+    <header>
+        <nav style="background-color:#6a0dad; padding:15px;">
+            <a href="/" style="color:white; font-size:20px; font-weight:bold; text-decoration:none;">
+                Online Code Editor
+            </a>
+
+            <a href="/Editor"
+               style="color:white; margin-left:20px; text-decoration:none;">
+                Editor
+            </a>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main role="main" class="pb-3">
+        @RenderBody()
+    </main>
+
+    <!-- FOOTER -->
+    <footer style="margin-top:40px; padding:15px; text-align:center; color:#6a0dad;">
+        <hr />
+        <p>&copy; @DateTime.Now.Year - Online Code Editor</p>
+    </footer>
+
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

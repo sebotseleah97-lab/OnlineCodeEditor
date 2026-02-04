@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OnlineCodeEditor", "OnlineCodeEditor\OnlineCodeEditor.csproj", "{56919FDB-2685-43C0-AF89-C2EFB3F8AB1B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{56919FDB-2685-43C0-AF89-C2EFB3F8AB1B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{56919FDB-2685-43C0-AF89-C2EFB3F8AB1B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{56919FDB-2685-43C0-AF89-C2EFB3F8AB1B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{56919FDB-2685-43C0-AF89-C2EFB3F8AB1B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1B9280CA-5879-4490-98E6-4A06B812A386}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,25 @@
+﻿@page
+@model EditorModel
+
+<h1 style="color:#6a0dad; text-align:center;">
+    🎉 Welcome to the Code Editor Page
+</h1>
+
+<p style="text-align:center;">
+    If you can see this, navigation is WORKING.
+</p>
+
+<div class="editor-container">
+    <form method="post">
+        <textarea id="codeEditor" name="Code">@Model.Code</textarea>
+        <br /><br />
+        <button type="submit" class="btn">Run Code</button>
+    </form>
+
+    @if (!string.IsNullOrEmpty(Model.Output))
+    {
+        <div class="output">
+            <pre>@Model.Output</pre>
+        </div>
+    }
+</div>
